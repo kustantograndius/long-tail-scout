@@ -1,0 +1,40 @@
+🦎 LongTail Scout — Solana new + trending pools, scored (2026-12-11T10:00:00.846255+00:00)
+
+ 1. [C  59.0/100] $PUNCH        (trending) liq $475.4K · vol24h $7.44M · pool Punch / SOL on pumpswap
+     🚩 24h price move 1075% — casino-grade volatility
+     mint NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump
+ 2. [C  51.9/100] $QEPE         (trending) liq $50.0K · vol24h $1.91M · pool QEPE / WBTC on pumpswap
+     🚩 24h volume is 38× liquidity — wash-trading / churn signature
+     mint A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL
+ 3. [C  51.1/100] $TWO          (trending) liq $68.3K · vol24h $3.05M · pool TWO / SOL on pumpswap
+     🚩 24h volume is 45× liquidity — wash-trading / churn signature
+     mint 7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump
+ 4. [C  45.2/100] $BOB          (trending) liq $23.8K · vol24h $2.55M · pool bob / SOL on pumpswap
+     🚩 24h volume is 107× liquidity — wash-trading / churn signature
+     mint A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD
+ 5. [D  44.4/100] $ONE          (new) liq $1.5K · vol24h $2.3K · pool ONE / SOL on pump-fun
+     🚩 Only $1.5K total liquidity — a small sell moves price violently
+     mint 2gBXerFh2cEU8gBeWTfPvrjzncrcBrZkfxYq4oSTpump
+ 6. [D  42.7/100] $BITPE        (new) liq $1.4K · vol24h $2.4K · pool BITPE / SOL on pump-fun
+     🚩 Only $1.4K total liquidity — a small sell moves price violently
+     mint F27iptNASN27tePvWNM85J1aV61YA3kL1ZXWek2Spump
+ 7. [D  42.6/100] $XHS          (new) liq $1.2K · vol24h $1.7K · pool XHS / SOL on pump-fun
+     🚩 Only $1.2K total liquidity — a small sell moves price violently
+     mint HNHYqMNV4LdzQYfvaoonbwFEGARM6kSVqJt7i72cpump
+ 8. [D  33.2/100] $VAGUEPOSTING (new) liq $1.6K · vol24h $239.81 · pool Vagueposting / SOL on pump-fun
+     🚩 Only $1.6K total liquidity — a small sell moves price violently
+     mint D9XB6Se9tR1SuGQHFFiJJRdC6WdKvAtWCSGVL8QSpump
+ 9. [D  33.1/100] $EPIC UBI     (new) liq $1.3K · vol24h $368.52 · pool EPIC UBI / SOL on pump-fun
+     🚩 Only $1.3K total liquidity — a small sell moves price violently
+     mint CBPSw7QkdLE1PTGfjXrp68EVndrHeRuWSDWoY1pBpump
+10. [D  33.0/100] $TESLA XMAS   (new) liq $1.6K · vol24h $246.35 · pool TESLA XMAS / SOL on pump-fun
+     🚩 Only $1.6K total liquidity — a small sell moves price violently
+     mint HVH2smuLBrf9cyc2CmxXqWeYpMVdQxwjsufnHJKXpump
+11. [D  31.1/100] $MMG          (new) liq $1.3K · vol24h $70.01 · pool MMG / SOL on pump-fun
+     🚩 Only $1.3K total liquidity — a small sell moves price violently
+     mint FjQSScoiA1hL9gFNUBH1jQFYQZsqhBE62HJ9BUbopump
+12. [D  30.8/100] $$AMST        (new) liq $434.82 · vol24h $259.01 · pool $AMST / SOL on pump-fun
+     🚩 Only $435 total liquidity — a small sell moves price violently
+     mint Fj4UHuAvodtV94eHB3qzm4LHDJN3719L1ZYm1pyLpump
+
+Data: CoinGecko API + GeckoTerminal (CoinGecko onchain). Not financial advice.

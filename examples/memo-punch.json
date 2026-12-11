@@ -1,0 +1,247 @@
+{
+  "generated_at": "2026-12-11T10:00:12.890103+00:00",
+  "token": {
+    "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+    "name": "パンチ",
+    "symbol": "Punch",
+    "decimals": 6,
+    "total_supply": 999703629656784.0,
+    "price_usd": 0.00521018007,
+    "fdv_usd": 5208635.92745445,
+    "market_cap_usd": 5208636.35348441,
+    "volume_h24_usd": 9226358.62418042,
+    "reserve_usd": 392350.51606813294,
+    "url": "https://www.geckoterminal.com/solana/tokens/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump"
+  },
+  "pools": [
+    {
+      "address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "name": "Punch / SOL",
+      "dex": "pumpswap",
+      "created_at": "2026-02-05T09:01:05Z",
+      "base_symbol": "Punch",
+      "base_address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "quote_symbol": "SOL",
+      "price_usd": 0.005134762811,
+      "reserve_usd": 475356.4406,
+      "fdv_usd": 5133241.01958337,
+      "market_cap_usd": 5133241.43944655,
+      "volume_h24_usd": 7440771.94023785,
+      "volume_h1_usd": 1806016.9866114,
+      "price_change_h24_pct": 1074.8,
+      "price_change_h1_pct": -6.0,
+      "txns_h24_buys": 37878,
+      "txns_h24_sells": 29634,
+      "txns_h24_buyers": 8927,
+      "txns_h24_sellers": 6493,
+      "url": "https://www.geckoterminal.com/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+    },
+    {
+      "address": "AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss",
+      "name": "Punch / SOL",
+      "dex": "meteora",
+      "created_at": "2026-02-19T17:18:55Z",
+      "base_symbol": "Punch",
+      "base_address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "quote_symbol": "SOL",
+      "price_usd": 0.005217316312,
+      "reserve_usd": 101856.5436,
+      "fdv_usd": 5215770.05417395,
+      "market_cap_usd": 5215770.48078742,
+      "volume_h24_usd": 1094916.9395289,
+      "volume_h1_usd": 276085.817830176,
+      "price_change_h24_pct": 257.33,
+      "price_change_h1_pct": -3.9,
+      "txns_h24_buys": 4688,
+      "txns_h24_sells": 3691,
+      "txns_h24_buyers": 1484,
+      "txns_h24_sellers": 1258,
+      "url": "https://www.geckoterminal.com/solana/pools/AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss"
+    },
+    {
+      "address": "HNPsPeDXAPN5keviUiJjzpGfATPNZb5PKpxtg1ex6kLp",
+      "name": "Punch / SOL",
+      "dex": "meteora",
+      "created_at": "2026-02-14T11:42:00Z",
+      "base_symbol": "Punch",
+      "base_address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "quote_symbol": "SOL",
+      "price_usd": 0.005411470497,
+      "reserve_usd": 128378.3166,
+      "fdv_usd": 5409866.6976315,
+      "market_cap_usd": 5409867.14012072,
+      "volume_h24_usd": 674342.915154187,
+      "volume_h1_usd": 197060.017704453,
+      "price_change_h24_pct": 1140.12,
+      "price_change_h1_pct": 0.32,
+      "txns_h24_buys": 2285,
+      "txns_h24_sells": 1454,
+      "txns_h24_buyers": 771,
+      "txns_h24_sellers": 601,
+      "url": "https://www.geckoterminal.com/solana/pools/HNPsPeDXAPN5keviUiJjzpGfATPNZb5PKpxtg1ex6kLp"
+    },
+    {
+      "address": "EbG7918F31k9B9XNsGhbidtf6z39yHr1PTgK7jS8m9n8",
+      "name": "Punch / SOL",
+      "dex": "meteora-dlmm-pro",
+      "created_at": "2026-12-11T08:15:38Z",
+      "base_symbol": "Punch",
+      "base_address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "quote_symbol": "SOL",
+      "price_usd": 0.005307353685,
+      "reserve_usd": 5427.3262,
+      "fdv_usd": 5305780.74276681,
+      "market_cap_usd": 5305781.17674253,
+      "volume_h24_usd": 69650.2666289471,
+      "volume_h1_usd": 17018.4043489971,
+      "price_change_h24_pct": 118.32,
+      "price_change_h1_pct": -2.52,
+      "txns_h24_buys": 2701,
+      "txns_h24_sells": 1869,
+      "txns_h24_buyers": 544,
+      "txns_h24_sellers": 439,
+      "url": "https://www.geckoterminal.com/solana/pools/EbG7918F31k9B9XNsGhbidtf6z39yHr1PTgK7jS8m9n8"
+    },
+    {
+      "address": "Ea3MBMvz8zDCRh4C91SHSDgx9SbLskpqkEdYtbuw1YQy",
+      "name": "Punch / USDC",
+      "dex": "meteora",
+      "created_at": "2026-12-11T09:34:35Z",
+      "base_symbol": "Punch",
+      "base_address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "quote_symbol": "USDC",
+      "price_usd": 0.005153692628,
+      "reserve_usd": 6807.0993,
+      "fdv_usd": 5152165.22634701,
+      "market_cap_usd": 5152165.64775805,
+      "volume_h24_usd": 2601.1999316795,
+      "volume_h1_usd": 2601.1999316795,
+      "price_change_h24_pct": -7.36,
+      "price_change_h1_pct": -7.36,
+      "txns_h24_buys": 116,
+      "txns_h24_sells": 135,
+      "txns_h24_buyers": 58,
+      "txns_h24_sellers": 56,
+      "url": "https://www.geckoterminal.com/solana/pools/Ea3MBMvz8zDCRh4C91SHSDgx9SbLskpqkEdYtbuw1YQy"
+    }
+  ],
+  "info": {
+    "description": "A baby Japanese macaque born just recently, who was abandoned right after birth and somehow survived thanks to six months of hand-rearing (artificial feeding) at a Japanese zoo. His name is Punch. The sight of him together with his stuffed monkey companion is now captivating so many people and going viral. Just like how he held on with the tiniest bit of hope and survived, may this become a meme that survives and thrives even in this brutal bear market.",
+    "websites": [
+      "https://punchonsolana.live",
+      "https://x.com/i/communities/2020059771030892626"
+    ],
+    "twitter_handle": "punch_on_sol",
+    "telegram_handle": "punchverif",
+    "discord_url": null,
+    "gt_score": 81.8661038961039,
+    "gt_score_details": {
+      "pool": 77.143,
+      "transaction": 100.0,
+      "creation": 100.0,
+      "info": 100.0,
+      "holders": 87.5
+    },
+    "holders": {
+      "count": 24126,
+      "distribution_percentage": {
+        "top_10": "33.6223",
+        "11_20": "8.9833",
+        "21_40": "11.5781",
+        "rest": "45.8163"
+      },
+      "last_updated": "2026-12-11T09:58:52Z"
+    },
+    "is_honeypot": "unknown",
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "developer_holding_percentage": "0.0",
+    "gt_verified": true,
+    "coingecko_coin_id": "punch-2"
+  },
+  "coingecko": {
+    "id": "punch-2",
+    "name": "パンチ (Punch)",
+    "symbol": "punch",
+    "market_cap_rank": 2796
+  },
+  "coingecko_plan": "public free (no key)",
+  "score": 73.4,
+  "grade": "B",
+  "verdict": "Tradable with care — real liquidity, but long-tail risks remain.",
+  "factors": [
+    {
+      "name": "Liquidity depth",
+      "points": 17.4,
+      "max": 20,
+      "evidence": "total reserve across pools $392.4K",
+      "flag": null,
+      "severity": null
+    },
+    {
+      "name": "Pool age",
+      "points": 12,
+      "max": 12,
+      "evidence": "oldest pool 309.0 days old (5 pool(s) seen)",
+      "flag": null,
+      "severity": null
+    },
+    {
+      "name": "Exit-liquidity ratio",
+      "points": 8.0,
+      "max": 14,
+      "evidence": "FDV $5.21M vs liquidity $392.4K = 13.3×",
+      "flag": null,
+      "severity": null
+    },
+    {
+      "name": "Volume health",
+      "points": 3.0,
+      "max": 12,
+      "evidence": "24h volume $9.23M, turnover 23.52× liquidity",
+      "flag": "24h volume is 24× liquidity — wash-trading / churn signature",
+      "severity": "high"
+    },
+    {
+      "name": "Trade balance",
+      "points": 11.4,
+      "max": 12,
+      "evidence": "24h 47668 buys / 36783 sells, 11784 buyers / 8847 sellers",
+      "flag": null,
+      "severity": null
+    },
+    {
+      "name": "Volatility",
+      "points": 0,
+      "max": 8,
+      "evidence": "largest 24h move across pools 1140.1%",
+      "flag": "24h price move 1140% — casino-grade volatility",
+      "severity": "medium"
+    },
+    {
+      "name": "Market structure",
+      "points": 8,
+      "max": 8,
+      "evidence": "5 pool(s) across 3 DEX(es): meteora, meteora-dlmm-pro, pumpswap",
+      "flag": null,
+      "severity": null
+    },
+    {
+      "name": "Identity, holders & authority",
+      "points": 7.6,
+      "max": 8,
+      "evidence": "website, X @punch_on_sol, community chat, description, GT score 82, 24,126 holders, top-10 hold 34%",
+      "flag": null,
+      "severity": null
+    },
+    {
+      "name": "CoinGecko listing",
+      "points": 6,
+      "max": 6,
+      "evidence": "listed as パンチ (Punch) (PUNCH), market-cap rank 2796",
+      "flag": null,
+      "severity": null
+    }
+  ],
+  "attribution": "Data: CoinGecko API + GeckoTerminal (CoinGecko onchain). Not financial advice."
+}

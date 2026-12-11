@@ -1,0 +1,146 @@
+{
+  "generated_at": "2026-12-11T10:00:22.935122+00:00",
+  "token": {
+    "address": "Fj4UHuAvodtV94eHB3qzm4LHDJN3719L1ZYm1pyLpump",
+    "name": "Almost",
+    "symbol": "$AMST",
+    "decimals": 6,
+    "total_supply": 2000000000000000.0,
+    "price_usd": 1.277614618e-08,
+    "fdv_usd": 25.5522923621,
+    "market_cap_usd": null,
+    "volume_h24_usd": null,
+    "reserve_usd": null,
+    "url": "https://www.geckoterminal.com/solana/tokens/Fj4UHuAvodtV94eHB3qzm4LHDJN3719L1ZYm1pyLpump"
+  },
+  "pools": [
+    {
+      "address": "2LLjNKwzTkTxkBmKqMhgMFmdan2uFgwQk8XjS2eoEgxg",
+      "name": "$AMST / SOL",
+      "dex": "pump-fun",
+      "created_at": "2026-12-11T09:57:10Z",
+      "base_symbol": "$AMST",
+      "base_address": "Fj4UHuAvodtV94eHB3qzm4LHDJN3719L1ZYm1pyLpump",
+      "quote_symbol": "SOL",
+      "price_usd": 1.022026557e-08,
+      "reserve_usd": 7.7487,
+      "fdv_usd": 20.44053114,
+      "market_cap_usd": null,
+      "volume_h24_usd": 427.1831896417,
+      "volume_h1_usd": 427.1831896417,
+      "price_change_h24_pct": -99.37,
+      "price_change_h1_pct": -99.37,
+      "txns_h24_buys": 115,
+      "txns_h24_sells": 117,
+      "txns_h24_buyers": 14,
+      "txns_h24_sellers": 13,
+      "url": "https://www.geckoterminal.com/solana/pools/2LLjNKwzTkTxkBmKqMhgMFmdan2uFgwQk8XjS2eoEgxg"
+    }
+  ],
+  "info": {
+    "description": null,
+    "websites": [],
+    "twitter_handle": null,
+    "telegram_handle": null,
+    "discord_url": null,
+    "gt_score": 19.74025974025974,
+    "gt_score_details": {
+      "pool": 28.571,
+      "transaction": 0.0,
+      "creation": 0.0,
+      "info": 20.0,
+      "holders": 31.25
+    },
+    "holders": {
+      "count": null,
+      "distribution_percentage": null,
+      "last_updated": "2026-12-11T09:58:51Z"
+    },
+    "is_honeypot": "unknown",
+    "mint_authority": "no",
+    "freeze_authority": "no",
+    "developer_holding_percentage": "0.0",
+    "gt_verified": false,
+    "coingecko_coin_id": null
+  },
+  "coingecko": null,
+  "coingecko_plan": "public free (no key)",
+  "score": 26.8,
+  "grade": "F",
+  "verdict": "Avoid — rug/dead-market signature. Do not ape.",
+  "factors": [
+    {
+      "name": "Liquidity depth",
+      "points": 0,
+      "max": 20,
+      "evidence": "total reserve across pools $8",
+      "flag": "Only $8 total liquidity — a small sell moves price violently",
+      "severity": "high"
+    },
+    {
+      "name": "Pool age",
+      "points": 0.1,
+      "max": 12,
+      "evidence": "oldest pool 0.1 hours old (1 pool(s) seen)",
+      "flag": "Oldest pool is 0.1h old — inside the classic rug window",
+      "severity": "high"
+    },
+    {
+      "name": "Exit-liquidity ratio",
+      "points": 11.9,
+      "max": 14,
+      "evidence": "FDV $26 vs liquidity $8 = 3.3×",
+      "flag": null,
+      "severity": null
+    },
+    {
+      "name": "Volume health",
+      "points": 1.0,
+      "max": 12,
+      "evidence": "24h volume $427, turnover 55.13× liquidity",
+      "flag": "24h volume only $427 — effectively dead market",
+      "severity": "medium"
+    },
+    {
+      "name": "Trade balance",
+      "points": 8.3,
+      "max": 12,
+      "evidence": "24h 115 buys / 117 sells, 14 buyers / 13 sellers",
+      "flag": null,
+      "severity": null
+    },
+    {
+      "name": "Volatility",
+      "points": 2.1,
+      "max": 8,
+      "evidence": "largest 24h move across pools 99.4%",
+      "flag": null,
+      "severity": null
+    },
+    {
+      "name": "Market structure",
+      "points": 3.2,
+      "max": 8,
+      "evidence": "1 pool(s) across 1 DEX(es): pump-fun",
+      "flag": "Single pool on a single DEX — one liquidity pull ends the market",
+      "severity": "medium"
+    },
+    {
+      "name": "Identity, holders & authority",
+      "points": 0.2,
+      "max": 8,
+      "evidence": "GT score 20",
+      "flag": "No website/socials/holder data on record — anonymous, disposable identity",
+      "severity": "medium"
+    },
+    {
+      "name": "CoinGecko listing",
+      "points": 0,
+      "max": 6,
+      "evidence": "not listed on CoinGecko (contract lookup 404)",
+      "flag": "Unlisted long-tail token — no third-party review",
+      "severity": "low"
+    }
+  ],
+  "attribution": "Data: CoinGecko API + GeckoTerminal (CoinGecko onchain). Not financial advice."
+}
