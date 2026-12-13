@@ -9,6 +9,19 @@ Built for the **Long Tail AI Agents** hackathon (CoinGecko × Superteam, Solana)
 
 ![Scout leaderboard](demo/screenshot-scout.png)
 
+| Due-diligence memo — trending token (grade B, wash-trading flagged) | Memo — minutes-old launch (grade F, "do not ape") |
+|---|---|
+| ![Memo PUNCH](demo/screenshot-memo-punch.png) | ![Memo AMST](demo/screenshot-memo-amst.png) |
+
+**Watch it work:** [3-minute demo video](https://www.loom.com/share/47fd803a58c34c54bcc7445fc22123ab) ·
+**Live example memos:** [PUNCH](https://kustantograndius.github.io/long-tail-scout/examples/memo-punch.html) ·
+[BONK](https://kustantograndius.github.io/long-tail-scout/examples/memo-bonk.html) ·
+[$AMST](https://kustantograndius.github.io/long-tail-scout/examples/memo-amst.html)
+
+*Built during the hackathon (11 Dec 2026) — a new project, not a reskin: the
+scoring model, both API clients, the CLI and every example output were created
+for this track.*
+
 ## Why
 
 Thousands of Solana tokens launch daily; most go to zero within hours. The
